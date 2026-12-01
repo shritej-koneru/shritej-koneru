@@ -10,9 +10,15 @@
 <a href="https://linkedin.com/in/shritej-koneru-560111324"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/shritej-koneru"><img src="https://img.shields.io/badge/FOLLOW%20ON%20GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=shritej-koneru&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/shritej-koneru?style=for-the-badge&logo=github&color=7c3aed" alt="GitHub followers" />
+<img src="https://img.shields.io/badge/BASED%20IN-VIJAYAWADA%2C%20INDIA-0f172a?style=for-the-badge" alt="Based in Vijayawada, India" />
+
 </div>
 
----
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,50:7c3aed,100:38bdf8&height=3" alt="" />
 
 ### ✨ A little about me
 
@@ -75,6 +81,8 @@ const shritej = {
 
 </details>
 
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,50:7c3aed,100:38bdf8&height=3" alt="" />
+
 ### 🌟 Experience & leadership
 
 | Role | Community / Organization | Since |
@@ -91,6 +99,17 @@ const shritej = {
 - **TechnoVate-SAHE:** Help shape ideas into actionable proposals and support campus innovation activities.
 
 </details>
+
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,50:7c3aed,100:38bdf8&height=3" alt="" />
+
+### 📊 GitHub at a glance
+
+<div align="center">
+
+<img height="170" src="https://streak-stats.demolab.com/?user=shritej-koneru&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shritej-koneru&theme=tokyonight" alt="GitHub profile details" />
+
+</div>
 
 ### 🐍 My contributions
 
@@ -126,6 +145,8 @@ My certificates are in this repository's [Certifications folder](https://github.
 
 <a href="https://shritej-koneru.s.gy/"><img src="https://img.shields.io/badge/Explore%20my%20portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio" /></a>
 <a href="https://linkedin.com/in/shritej-koneru-560111324"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by;Build+something+useful.;Then+make+it+better." alt="Thanks for visiting" /></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0f172a&height=110&section=footer" alt="Decorative gradient footer" />
 
