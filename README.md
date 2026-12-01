@@ -140,7 +140,7 @@ My certificates are in this repository's [Certifications folder](https://github.
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/JIN2-ASCII/-JIN2-ASCII/main/BLACK-HOLE/images/preview.gif" alt="Black Hole, ASCII code art by JIN2" />
+<img width="55%" src="https://raw.githubusercontent.com/JIN2-ASCII/-JIN2-ASCII/main/BLACK-HOLE/images/preview.gif" alt="Black Hole, ASCII code art by JIN2" />
 
 <sub>Black Hole · ASCII code art by <a href="https://github.com/JIN2-ASCII/-JIN2-ASCII/tree/main/BLACK-HOLE">JIN2</a> (<a href="https://instagram.com/jin_22ee">@jin_22ee</a>), shown with the artist's permission.</sub>
 
