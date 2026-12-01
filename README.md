@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:7c3aed&height=200&section=header&text=Shritej%20Koneru&fontSize=46&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20AI%20and%20Mobile%20App%20Enthusiast&descAlignY=59&descSize=17" alt="Shritej Koneru — developer profile" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Hey+there!+Welcome+to+my+GitHub+%F0%9F%91%8B;I+build+web+apps%2C+AI+tools+%26+Android+apps;Turning+ideas+into+working+products+%E2%9C%A8;Code.+Create.+Learn.+Repeat." alt="Animated developer introduction" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Hey+there!+Welcome+to+my+GitHub;I+build+web+apps%2C+AI+tools+%26+Android+apps;Turning+ideas+into+working+products;Code.+Create.+Learn.+Repeat." alt="Animated developer introduction" /></a>
 
 <br/>
 
@@ -20,7 +20,7 @@
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,50:7c3aed,100:38bdf8&height=3" alt="" />
 
-### ✨ A little about me
+### A little about me
 
 ```typescript
 const shritej = {
@@ -34,9 +34,9 @@ const shritej = {
 };
 ```
 
-🎓 Studying **Computer Science** at **Siddhartha Academy of Higher Education** · 💡 I enjoy turning ambitious ideas into practical software.
+Studying **Computer Science** at **Siddhartha Academy of Higher Education** · I enjoy turning ambitious ideas into practical software.
 
-### 🧰 My developer toolkit
+### My developer toolkit
 
 <div align="center">
 
@@ -58,41 +58,41 @@ const shritej = {
 
 </div>
 
-### 🚀 Featured builds
+### Featured builds
 
-| Project | What it is | Tech | Links |
-| :--- | :--- | :--- | :--- |
-| **EquiAlert** | Dashboard for the Indian stock market with watchlists, market news and a stock chatbot | TypeScript, React, Node.js, Python | [Live](https://equialert.onrender.com/) · [Code](https://github.com/shritej-koneru/EquiAlert) |
-| **Stocks-API** | Quotes, price history and technical indicators from Google Finance and Yahoo Finance, with a search dashboard | Python, FastAPI, SQLite / PostgreSQL | [Dashboard](https://stocks-api-a62m.onrender.com/dashboard) · [Code](https://github.com/shritej-koneru/Stocks-API) |
-| **ProjectNOVA** | Service site for student laptop optimisation, with a 3D hero and a full service catalogue | Next.js, TypeScript, Tailwind CSS, Three.js | [Live](https://projectnova.s.gy/nova) · [Code](https://github.com/shritej-koneru/ProjectNOVA) |
-| **Multi-File Conversion** | Batch conversion of documents, images, audio and video | TypeScript, React, Docker | [Live](https://multi-file-conversion-1.onrender.com) · [Code](https://github.com/shritej-koneru/Multi-File-Conversion) |
-| **RetroOS** | A retro operating system that runs in the browser | JavaScript, HTML, CSS | [Live](https://shritej-koneru.github.io/retroos/) · [Code](https://github.com/shritej-koneru/retroos) |
-| **Expense Tracker** | Offline Android app for logging income and expenses, with charts | Kotlin, Android, SQLite | [Download](https://github.com/shritej-koneru/Expense-Tracker-App/releases/latest) · [Code](https://github.com/shritej-koneru/Expense-Tracker-App) |
-| **QR Display** | Turns uploaded GIFs into QR codes shown in a hologram-style viewer (MIT licensed) | JavaScript, Express, Supabase | [Code](https://github.com/shritej-koneru/QR-display-as-Hologram) |
+| Project | What it is | Links |
+| :--- | :--- | :--- |
+| **EquiAlert** | Indian stock market dashboard with watchlists and news | [Live](https://equialert.onrender.com/) · [Code](https://github.com/shritej-koneru/EquiAlert) |
+| **Stocks-API** | Stock quotes, history and indicators, with a search dashboard | [Dashboard](https://stocks-api-a62m.onrender.com/dashboard) · [Code](https://github.com/shritej-koneru/Stocks-API) |
+| **ProjectNOVA** | Service site for student laptop optimisation | [Live](https://projectnova.s.gy/nova) · [Code](https://github.com/shritej-koneru/ProjectNOVA) |
+| **Multi-File Conversion** | Batch conversion of documents, images, audio and video | [Live](https://multi-file-conversion-1.onrender.com) · [Code](https://github.com/shritej-koneru/Multi-File-Conversion) |
+| **Expense Tracker** | Offline Android app for income and expenses | [Download](https://github.com/shritej-koneru/Expense-Tracker-App/releases/latest) · [Code](https://github.com/shritej-koneru/Expense-Tracker-App) |
 
 <details>
-<summary><b>🧪 More projects worth exploring</b></summary>
+<summary><b>More projects worth exploring</b></summary>
 
-- 🌐 [**AWS Student Builder Group site**](https://www.awssahe.in) — Official site for the club at Siddhartha University · [Code](https://github.com/shritej-koneru/awssahe)
-- 🧈 [**Uppalapati Farms**](https://uppalapatifarms.com) — Storefront I built for a client's ghee business
-- 🌊 [**FloatChatSAHE**](https://github.com/shritej-koneru/FloatChatSAHE) — Chat interface for ARGO oceanographic float data
-- 🤖 [**FRIDAY**](https://github.com/shritej-koneru/FRIDAY-Personal-Assistant) — Windows voice assistant with pluggable AI providers
-- 📅 [**Event Management Hub**](https://github.com/shritej-koneru/Event-Management-Hub-EPICS) — Android app for campus events, built for EPICS
+- [**RetroOS**](https://shritej-koneru.github.io/retroos/) — A retro operating system that runs in the browser · [Code](https://github.com/shritej-koneru/retroos)
+- [**QR Display**](https://github.com/shritej-koneru/QR-display-as-Hologram) — Turns uploaded GIFs into QR codes shown in a hologram-style viewer (MIT licensed)
+- [**AWS Student Builder Group site**](https://www.awssahe.in) — Official site for the club at Siddhartha University · [Code](https://github.com/shritej-koneru/awssahe)
+- [**Uppalapati Farms**](https://uppalapatifarms.com) — Storefront I built for a client's ghee business
+- [**FloatChatSAHE**](https://github.com/shritej-koneru/FloatChatSAHE) — Chat interface for ARGO oceanographic float data
+- [**FRIDAY**](https://github.com/shritej-koneru/FRIDAY-Personal-Assistant) — Windows voice assistant with pluggable AI providers
+- [**Event Management Hub**](https://github.com/shritej-koneru/Event-Management-Hub-EPICS) — Android app for campus events, built for EPICS
 
 </details>
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,50:7c3aed,100:38bdf8&height=3" alt="" />
 
-### 🌟 Experience & leadership
+### Experience & leadership
 
 | Role | Community / Organization | Since |
 | :--- | :--- | :--- |
-| 🎨 **Web Designer** | AWS Student Builder Group, Siddhartha University | Jun 2026 |
-| 💡 **Campus Innovator** | SPARC Foundation | Jan 2026 |
-| 🚀 **Ideate Station Executive** | TechnoVate-SAHE | Sep 2025 |
+| **Web Designer** | AWS Student Builder Group, Siddhartha University | Jun 2026 |
+| **Campus Innovator** | SPARC Foundation | Jan 2026 |
+| **Ideate Station Executive** | TechnoVate-SAHE | Sep 2025 |
 
 <details>
-<summary><b>💬 What I do in these roles</b></summary>
+<summary><b>What I do in these roles</b></summary>
 
 - **AWS Student Builder Group:** Build responsive web experiences and contribute to cloud-focused community content.
 - **SPARC Foundation:** Work on student-focused technical initiatives and innovation.
@@ -102,16 +102,17 @@ const shritej = {
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:2563eb,50:7c3aed,100:38bdf8&height=3" alt="" />
 
-### 📊 GitHub at a glance
+### GitHub at a glance
 
 <div align="center">
 
-<img width="48%" src="https://streak-stats.demolab.com/?user=shritej-koneru&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shritej-koneru&theme=tokyonight" alt="GitHub profile details" />
+<img width="60%" src="https://streak-stats.demolab.com/?user=shritej-koneru&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
+
+<img width="60%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shritej-koneru&theme=tokyonight" alt="GitHub profile details" />
 
 </div>
 
-### 🐍 My contributions
+### My contributions
 
 <div align="center">
 
@@ -124,7 +125,7 @@ const shritej = {
 </div>
 
 <details>
-<summary><b>🏅 Certifications & continuous learning</b></summary>
+<summary><b>Certifications & continuous learning</b></summary>
 
 - **NPTEL / IIT Kharagpur:** Programming in Java — Elite certification
 - **Cisco Networking Academy:** C++ Essentials 1 & 2, Python Essentials 1 & 2, JavaScript Essentials 1, HTML Essentials, CSS Essentials, Linux Essentials
@@ -139,7 +140,7 @@ My certificates are in this repository's [Certifications folder](https://github.
 
 <div align="center">
 
-### 🤝 Let's build something awesome
+### Let's build something awesome
 
 *Have an interesting idea, project, or collaboration? I'd love to hear about it.*
 
