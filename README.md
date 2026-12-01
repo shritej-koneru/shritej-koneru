@@ -140,12 +140,6 @@ My certificates are in this repository's [Certifications folder](https://github.
 
 <div align="center">
 
-<img width="100%" src="assets/black-hole.svg" alt="Animated ASCII black hole" />
-
-</div>
-
-<div align="center">
-
 ### Let's build something awesome
 
 *Have an interesting idea, project, or collaboration? I'd love to hear about it.*
