@@ -54,36 +54,24 @@ const shritej = {
 
 ### 🚀 Featured builds
 
-<div align="center">
-
-<a href="https://github.com/shritej-koneru/EquiAlert"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shritej-koneru&repo=EquiAlert&theme=tokyonight&hide_border=true" alt="EquiAlert project card" /></a>
-<a href="https://github.com/shritej-koneru/FloatChatSAHE"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shritej-koneru&repo=FloatChatSAHE&theme=tokyonight&hide_border=true" alt="FloatChatSAHE project card" /></a>
-<a href="https://github.com/shritej-koneru/Stocks-API"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shritej-koneru&repo=Stocks-API&theme=tokyonight&hide_border=true" alt="Stocks API project card" /></a>
-<a href="https://github.com/shritej-koneru/Multi-File-Conversion"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shritej-koneru&repo=Multi-File-Conversion&theme=tokyonight&hide_border=true" alt="Multi File Conversion project card" /></a>
-<a href="https://github.com/shritej-koneru/ProjectNOVA"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shritej-koneru&repo=ProjectNOVA&theme=tokyonight&hide_border=true" alt="ProjectNOVA project card" /></a>
-
-</div>
-
-<details>
-<summary><b>🔍 Explore what these projects do</b></summary>
-
-| Project | What I built | Tech |
-| :--- | :--- | :--- |
-| [**EquiAlert**](https://github.com/shritej-koneru/EquiAlert) | Indian stock market dashboard with watchlists, news, and AI insights | React, TypeScript, Node.js, Python |
-| [**FloatChatSAHE**](https://github.com/shritej-koneru/FloatChatSAHE) | Conversational exploration of ARGO oceanographic data | Python, JavaScript, SQL, Google Cloud |
-| [**Stocks-API**](https://github.com/shritej-koneru/Stocks-API) | Market-data API with technical indicators and source fallback | Python, FastAPI, SQLite / PostgreSQL |
-| [**Multi-File-Conversion**](https://github.com/shritej-koneru/Multi-File-Conversion) | Batch conversion of documents, images, audio, and video | TypeScript, React, Docker |
-| [**ProjectNOVA**](https://github.com/shritej-koneru/ProjectNOVA) | Laptop optimization service site with immersive motion and 3D effects | Next.js, Tailwind CSS, Framer Motion, Three.js |
-
-</details>
+| Project | What it is | Tech | Links |
+| :--- | :--- | :--- | :--- |
+| **EquiAlert** | Dashboard for the Indian stock market with watchlists, market news and a stock chatbot | TypeScript, React, Node.js, Python | [Live](https://equialert.onrender.com/) · [Code](https://github.com/shritej-koneru/EquiAlert) |
+| **Stocks-API** | Quotes, price history and technical indicators from Google Finance and Yahoo Finance, with a search dashboard | Python, FastAPI, SQLite / PostgreSQL | [Dashboard](https://stocks-api-a62m.onrender.com/dashboard) · [Code](https://github.com/shritej-koneru/Stocks-API) |
+| **ProjectNOVA** | Service site for student laptop optimisation, with a 3D hero and a full service catalogue | Next.js, TypeScript, Tailwind CSS, Three.js | [Live](https://projectnova.s.gy/nova) · [Code](https://github.com/shritej-koneru/ProjectNOVA) |
+| **Multi-File Conversion** | Batch conversion of documents, images, audio and video | TypeScript, React, Docker | [Live](https://multi-file-conversion-1.onrender.com) · [Code](https://github.com/shritej-koneru/Multi-File-Conversion) |
+| **RetroOS** | A retro operating system that runs in the browser | JavaScript, HTML, CSS | [Live](https://shritej-koneru.github.io/retroos/) · [Code](https://github.com/shritej-koneru/retroos) |
+| **Expense Tracker** | Offline Android app for logging income and expenses, with charts | Kotlin, Android, SQLite | [Download](https://github.com/shritej-koneru/Expense-Tracker-App/releases/latest) · [Code](https://github.com/shritej-koneru/Expense-Tracker-App) |
+| **QR Display** | Turns uploaded GIFs into QR codes shown in a hologram-style viewer (MIT licensed) | JavaScript, Express, Supabase | [Code](https://github.com/shritej-koneru/QR-display-as-Hologram) |
 
 <details>
 <summary><b>🧪 More projects worth exploring</b></summary>
 
-- 🤖 [**FRIDAY — Personal AI Voice Assistant**](https://github.com/shritej-koneru/FRIDAY-Personal-Assistant) — Windows voice assistant with pluggable AI providers
-- 🖥️ [**RetroOS**](https://github.com/shritej-koneru/retroos) — Retro browser operating system
-- 📅 [**Event Management Hub**](https://github.com/shritej-koneru/Event-Management-Hub-EPICS) — Campus event coordination application
-- 💸 [**Expense Tracker App**](https://github.com/shritej-koneru/Expense-Tracker-App) — Personal finance and spending analytics
+- 🌐 [**AWS Student Builder Group site**](https://www.awssahe.in) — Official site for the club at Siddhartha University · [Code](https://github.com/shritej-koneru/awssahe)
+- 🧈 [**Uppalapati Farms**](https://uppalapatifarms.com) — Storefront I built for a client's ghee business
+- 🌊 [**FloatChatSAHE**](https://github.com/shritej-koneru/FloatChatSAHE) — Chat interface for ARGO oceanographic float data
+- 🤖 [**FRIDAY**](https://github.com/shritej-koneru/FRIDAY-Personal-Assistant) — Windows voice assistant with pluggable AI providers
+- 📅 [**Event Management Hub**](https://github.com/shritej-koneru/Event-Management-Hub-EPICS) — Android app for campus events, built for EPICS
 
 </details>
 
@@ -104,26 +92,7 @@ const shritej = {
 
 </details>
 
-### 📊 My GitHub universe
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shritej-koneru&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shritej-koneru&amp;show_icons=true&amp;theme=default&amp;hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shritej-koneru&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shritej-koneru&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shritej-koneru&amp;layout=compact&amp;theme=default&amp;hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shritej-koneru&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages" />
-</picture>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=shritej-koneru&bg_color=0d1117&color=38bdf8&line=818cf8&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-
-</div>
-
-### 🐍 Watch my contributions come alive
+### 🐍 My contributions
 
 <div align="center">
 
@@ -132,8 +101,6 @@ const shritej = {
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shritej-koneru/shritej-koneru/output/github-snake.svg" />
   <img width="100%" src="https://raw.githubusercontent.com/shritej-koneru/shritej-koneru/output/github-snake.svg" alt="Animated contribution snake" />
 </picture>
-
-<sub>Generated automatically by GitHub Actions after its first successful run.</sub>
 
 </div>
 
@@ -145,7 +112,7 @@ const shritej = {
 - **EduSkills / AICTE:** Google Android Developer and Android Developer Virtual Internship
 - **Additional learning:** Gemini AI, quantum fundamentals, full-stack development and game development workshops
 
-My existing certificates remain in this repository's certificates folder.
+My certificates are in this repository's [Certifications folder](https://github.com/shritej-koneru/shritej-koneru/tree/main/Certifications).
 
 </details>
 
