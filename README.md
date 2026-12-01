@@ -106,8 +106,8 @@ const shritej = {
 
 <div align="center">
 
-<img height="170" src="https://streak-stats.demolab.com/?user=shritej-koneru&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shritej-koneru&theme=tokyonight" alt="GitHub profile details" />
+<img width="48%" src="https://streak-stats.demolab.com/?user=shritej-koneru&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shritej-koneru&theme=tokyonight" alt="GitHub profile details" />
 
 </div>
 
